@@ -1,48 +1,48 @@
 {
   "_meta": {
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-17",
     "source": "yfinance (daily, GitHub Action)"
   },
   "US10Y": {
     "ticker": "^TNX",
-    "level": 4.86,
-    "wow_chg": -0.14,
-    "wow_pct": -2.9,
-    "ytd_pct": -4.52
+    "level": 4.89,
+    "wow_chg": -0.04,
+    "wow_pct": -0.85,
+    "ytd_pct": -3.98
   },
   "DXY": {
     "ticker": "DX-Y.NYB",
-    "level": 106.24,
-    "wow_chg": 1.5,
-    "wow_pct": 1.43,
-    "ytd_pct": 4.32
+    "level": 106.51,
+    "wow_chg": 1.86,
+    "wow_pct": 1.78,
+    "ytd_pct": 4.59
   },
   "VIX": {
     "ticker": "^VIX",
-    "level": 24.23,
-    "wow_chg": 2.4,
-    "wow_pct": 10.99,
-    "ytd_pct": 21.21
+    "level": 23.77,
+    "wow_chg": 3.04,
+    "wow_pct": 14.66,
+    "ytd_pct": 18.91
   },
   "Brent": {
     "ticker": "BZ=F",
-    "level": 81.95,
-    "wow_chg": -7.75,
-    "wow_pct": -8.64,
-    "ytd_pct": -25.41
+    "level": 85.48,
+    "wow_chg": -4.22,
+    "wow_pct": -4.7,
+    "ytd_pct": -22.19
   },
   "SPX": {
     "ticker": "^GSPC",
-    "level": NaN,
-    "wow_chg": NaN,
-    "wow_pct": NaN,
-    "ytd_pct": NaN
+    "level": 6974.08,
+    "wow_chg": -283.99,
+    "wow_pct": -3.91,
+    "ytd_pct": -9.32
   },
   "Gold": {
     "ticker": "GC=F",
-    "level": 3678.2,
-    "wow_chg": -123.6,
-    "wow_pct": -3.25,
-    "ytd_pct": -12.03
+    "level": 3688.5,
+    "wow_chg": -113.3,
+    "wow_pct": -2.98,
+    "ytd_pct": -11.78
   }
 }
