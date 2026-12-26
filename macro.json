@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "source": "yfinance (daily, GitHub Action)"
   },
   "US10Y": {
@@ -15,7 +15,7 @@
     "level": 106.06,
     "wow_chg": 0.01,
     "wow_pct": 0.01,
-    "ytd_pct": 4.03
+    "ytd_pct": 4.02
   },
   "VIX": {
     "ticker": "^VIX",
@@ -26,10 +26,10 @@
   },
   "Brent": {
     "ticker": "BZ=F",
-    "level": 88.22,
-    "wow_chg": -1.44,
-    "wow_pct": -1.61,
-    "ytd_pct": -23.82
+    "level": 90.8,
+    "wow_chg": 1.14,
+    "wow_pct": 1.27,
+    "ytd_pct": -21.6
   },
   "SPX": {
     "ticker": "^GSPC",
